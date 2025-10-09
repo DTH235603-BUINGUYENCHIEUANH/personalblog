@@ -1,0 +1,720 @@
+
+/*----FONT + COLOR----*/
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&family=Handjet:wght,ELGR,ELSH@100..900,1..2,0..16&family=League+Gothic&display=swap');
+/*blue #2C365A white #EEE8DF cream #C4BCB0 expresso #3E2723*/
+body{
+    color: #3E2723;
+    background: #EEE8DF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*HEADER*/
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header #headerimg {
+    width: 100%;
+    height: 500px;
+    display: block;
+    justify-content: center;
+    position: relative;
+    object-fit: cover;
+    clip-path: path("M 10 0 L 790 0 A 10, 10, 0, 0, 1 800 10 L 800 90 A 10, 10, 0, 0, 0 810 100 L 1190 100 A 10, 10, 0, 0, 1 1200 110 L 1200 490 A 10, 10, 0, 0, 1 1190 500 L 450 500 A 10, 10, 0, 0, 1 440 490 L 440 380 A 10, 10, 0, 0, 0 430 370 L 10 370 A 10, 10, 0, 0, 1 0 360 L 0 10 A 10, 10, 0, 0, 1 10, 0 Z");
+}
+
+.nav-bar{
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0); 
+    font-size: 70px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    width: 400px;
+    height: 100px;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-bar a{
+    text-decoration: none;
+    color: #3E2723;
+    margin: 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    transform: scale(1);
+}
+
+.nav-bar a:hover{
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+header #home-title{
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    margin-bottom: 15px;
+    width: 400px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0); 
+}
+
+/*------------MAIN*/
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    max-width: 1200px;
+    margin: 10px auto;
+    gap: 20px;
+    align-items: start;
+}
+
+/*column 1*/
+.column1 {
+    font-family: 'League Gothic', Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background: #C4BCB0;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.column1 .quote .quote-container{
+    width: 300px;
+    max-width: 100%;
+    height: 60px;
+    overflow: hidden;/* [QUAN TRỌNG] Ẩn phần nội dung bị tràn ra ngoài */
+    margin: 10px auto;
+    background-image: url(https://i.pinimg.com/736x/67/a2/af/67a2af6017ac50a09da4721082abd376.jpg);
+    background-size: 100px 100px;
+    background-repeat: repeat;
+    border-radius: 5px;
+    border: #3E2723 1px solid;
+}
+.column1 .quote .quote-container p{
+    font-family: 'League Gothic', Arial, Helvetica, sans-serif;
+    padding: 5px;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0);
+    margin: 7px auto;
+    font-size: 20px;
+    animation: gentle-wiggle 2s ease-in-out infinite;
+}
+
+/* [KEYFRAMES MỚI] Animation Lắc Lư Nhẹ */
+@keyframes gentle-wiggle {
+    0% {
+        /* Bắt đầu: dịch chuyển 0 (vị trí gốc) */
+        transform: translate(0, 0); 
+    }
+    25% {
+        /* Lắc nhẹ lên và sang phải */
+        transform: translate(1px, -1px); 
+    }
+    50% {
+        /* Quay lại gần vị trí gốc */
+        transform: translate(-1px, 0);
+    }
+    75% {
+        /* Lắc nhẹ xuống và sang trái */
+        transform: translate(1px, 1px);
+    }
+    100% {
+        /* Kết thúc: quay lại vị trí gốc */
+        transform: translate(0, 0);
+    }
+}
+
+.column1 img{
+    width: 300px;
+    max-width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block; 
+    margin: 5px auto; 
+}
+
+/*Tivi*/
+.column1 .tivi{
+    width: 300px;
+    height: 150px;
+    background-image: url(img/starnenvang.jpg.crdownload);
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    border-radius: 5px;
+    margin: 0 auto;
+    position: relative;
+}
+.column1 .tv{
+    width: 250px;
+    height: 100px;
+    background: #333;
+    border: #3E2723 solid 5px;
+    border-radius: 5px;
+    color: #EEE8DF;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.column1 .tv a{
+    text-decoration: none;
+    color: #EEE8DF;
+    transition: all 0.3s ease-in-out;
+    transform: scale(1);
+}
+
+.column1 .tv a:hover
+{
+    text-decoration: underline;
+    transform: scale(1.05);
+}
+
+.column1 .tivi .tv-leg{
+    width: 20px;
+    height: 15px;
+    background: #3E2723;
+    border-radius: 2px;
+    position: absolute;
+    top: 116px; 
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%); 
+}
+
+.column1 .tivi .tv-leg2{
+    width: 60px;
+    height: 10px;
+    background: #3E2723;
+    border-radius: 2px;
+    top: 115px; 
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%); 
+}
+
+/*Month movie*/
+.column1 .monthmovie{
+    width: 300px;
+    height: 410px;
+    background: #EEE8DF;
+    border-radius: 5px;
+    margin: 5px auto 5px auto;
+    position: relative;
+}
+
+/* .column1 .monthmovie #movieofthismonth{
+    width: 100%;
+    height: auto;
+    position: absolute;
+    color: #3E2723;
+    margin: 0 auto 5px auto;
+    padding: 5px 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+ 
+.column1 .moviename{
+    width: 258px;
+    height: 370px;
+    background: #3E2723;
+    border-radius: 5px;
+    position: absolute;
+    top: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+} 
+
+.column1 .monthmovie img{
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 5px;
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.column1 .monthmovie #name{
+    color: #EEE8DF;
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0);
+    font-size: 30px;
+    position: absolute;
+    top: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    left: 3%; 
+}
+
+/*moments*/
+.moment h2{
+    display: flex;
+    justify-content: center;
+    margin: 5px auto;
+}
+
+.moment .status{
+    background: #3E2723;
+    width: 300px;
+    height: 200px;
+    position: relative;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.moment .status img{
+    position: absolute;
+    top: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 0px;
+    width: 290px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.moment p{
+    position: absolute;
+    top: 145px;
+    color: #EEE8DF;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/*column 2*/
+.column2 {
+    order: 2;
+    flex: 2;
+    /*Text*/
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background-image: url(img/blurstar.jpg.crdownload);
+    background-size: 200px auto;
+    background-repeat: repeat;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.column2 h2{
+    color: #3E2723;
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0);
+    font-size: 40px;
+    font-style: italic;
+    display: flex;
+    justify-content: center;
+    margin: 15px auto;
+}
+.column2 .post1, .post2, .post3{
+    position: relative;
+    width: 100%;
+    height: 140px;
+    background: #C4BCB0;
+    margin: 0 0 10px 0;
+    border-radius: 5px;
+    transform: scale(1);
+    transition: all 0.3s ease-in-out 0s;
+    box-shadow: 1px 1px 2px 1px #3E2723;
+}
+
+.column2 .post1:hover, 
+.column2 .post2:hover, 
+.column2 .post3:hover {
+    transform: scale(1.05);
+}
+
+
+.column2 img{
+    position: absolute;
+    width: 120px;
+    max-width: 100%;
+    height: 120px;
+    object-fit: cover;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.column2 .nd{
+    position: absolute;
+    left: 130px;
+}
+
+.column2 a{
+    text-decoration: none;
+    color: #3E2723;
+    font-family: 'Handjet', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0);
+    font-size: 25px;
+    transition: all 0.4s ease-in-out 0s;
+}
+
+.column2 a:hover{
+    text-decoration: underline;
+}
+
+.column2 .date{
+    font-family: sans-serif;
+    color: grey;
+    font-size: 12px;
+}
+
+.column2 .readmore a{
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    scale: (1);
+    transition: all 0.3s ease-in-out;
+    text-decoration: underline;
+}
+
+.column2 .readmore h2:hover{
+    transform: scale(1.05);
+}
+/*column 3*/
+.column3{
+    order: 3;
+    /* flex: 1;
+    width: 350px; */
+    height: auto;
+    /*Text*/
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.column3 .introduce{
+    background: #C4BCB0;
+    width: 100%;
+    height: 280px;
+    position: relative; 
+    padding: 10px;
+    margin: 0 0 10px 0;
+    border-radius: 5px;
+}
+
+.column3 .introduce h3{
+    font-family: 'Handjet', Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    position: absolute;
+    margin-top: 0px;
+    top: 10px;
+    left: 5%;
+}
+
+.column3 .introduce .content{
+    position: absolute;
+    background: whitesmoke;
+    color: gray;
+    font-family: monospace, Arial, Helvetica, sans-serif;
+    padding: 5px;
+    width: 90%;
+    height: auto;
+    border-radius: 5px;
+    border: gray solid 2px;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.column3 .introduce .content a{
+    text-decoration: underline;
+    color: gray;
+    font-family: monospace, Arial, Helvetica, sans-serif;
+    transition: all 0.3s ease 0;
+}
+
+.column3 .introduce .content a:hover{
+    font-size: 18px;
+    color: #3E2723;
+}
+
+.column3 .introduce img{
+    position: absolute;
+    width: 150px;
+    height: auto;
+    top: 170px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/*----Message*/
+.column3 .message{
+    position: relative;
+    background: #3E2723;
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    border: 2px #C4BCB0 solid;
+    padding: 10px;
+}
+
+.column3 .message h3{
+    position: absolute;
+    width: 90%;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #EEE8DF;
+    font-family: 'Handjet',Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    margin-top: 0px;
+}
+
+.column3 .message textarea{
+    position: absolute;
+    top: 50px;
+    width: 90%;
+    height: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.column3 .message button{
+    position: absolute;
+    font-family: monospace, Arial, Helvetica, sans-serif;
+    top: 80%;
+    left: 4.5%;
+}
+
+/*----Rate*/
+.column3 .rate{
+    position: relative;
+    width: 100%;
+    height: 80px;
+    background: #C4BCB0;
+    border-radius: 5px;
+    border: #3E2723 2px solid;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.column3 .rate h3{
+    position: relative;
+    font-family: 'Handjet', Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    width: 250px;
+    margin: 0 auto;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.rating {
+    position: absolute;
+    left: 40%;
+    transform: translateX(-40%);
+    top: 45px;
+    font-size: 25px; /* Kích thước ngôi sao */
+    width: 200px;
+    color: whitesmoke;    
+    display: inline-block;
+    direction: rtl;  /* Xoay hướng để CSS hover hoạt động mượt mà hơn */
+}
+
+.rating > span {
+    cursor: pointer;
+    padding: 0 5px;
+    transition: color 0.2s; /* Hiệu ứng chuyển màu mượt */
+    display: inline-block;
+    direction: ltr;  /* Đặt lại hướng cho từng ngôi sao */
+}
+
+/* 1. HIỆU ỨNG DI CHUỘT (Hover) */
+/* Khi di chuột vào 1 sao, tất cả các sao trước đó (theo thứ tự RTL) đều đổi màu */
+.rating > span:hover,
+.rating > span:hover ~ span {
+    color: gold;
+}
+
+/* 2. LƯU LẠI CHỌN LỰA (Active - quan trọng nhất) */
+/* Đảm bảo các sao từ sao đã chọn (active) trở đi (~) đều màu vàng */
+.rating.rated > span.active,
+.rating.rated > span.active ~ span {
+    color: gold !important; 
+}
+
+/* Đảm bảo các sao sau sao đã chọn (từ bên trái của sao active) thì màu xám */
+.rating.rated > span:not(.active),
+.rating.rated > span:not(.active) ~ span {
+    color: #3E2723; 
+}
+
+/*---Music box*/
+.column3 .musicbox{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background-color: #3E2723;
+    margin-top: 5px;
+    padding: 10px;
+     /* [QUAN TRỌNG] Thêm transition cho height */
+    transition: height 0.5s ease-in-out; 
+}
+
+.column3 .musicbox h3{
+    position: absolute;
+    width: 250px;
+    height: 300px;
+    font-size: 25px;
+    color: #EEE8DF;
+    font-family: 'Handjet', Arial, Helvetica, sans-serif;
+    margin: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.column3 .musicbox .cat img{
+    position: absolute;
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%) scale(1); 
+    cursor: pointer;
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.column3 .musicbox .cat img:hover{
+    transform: translateX(-50%) scale(1.05);
+}
+
+.column3 .musicbox img{
+    /* Ảnh lấp đầy vùng nút bấm */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* [CSS MỚI] Ẩn Playlist Ban Đầu (Dùng cho JS) */
+.playlist {
+    /* Đặt playlist bên dưới chú mèo */
+    /* position: absolute;
+    top: 250px; /* Đặt ngay dưới chiều cao ban đầu (200px mèo + 50px top + khoảng cách) */
+    /*left: 0;
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%); */
+    margin-top: 250px; /* Bắt đầu ngay dưới ảnh mèo */
+    width: 90%; 
+    margin-left: auto;
+    margin-right: auto;
+    /* Cơ chế ẩn/hiện bằng CSS */
+    max-height: 0; 
+    overflow: hidden; 
+    transition: max-height 0.5s ease-in-out; 
+    padding: 0; 
+}
+
+/* Class được kích hoạt bằng JavaScript */
+.playlist.active {
+    max-height: 400px; /* Phải lớn hơn chiều cao iframe (ví dụ 300px) */
+    padding: 10px 0; 
+}
+
+/*--Thanh cuộn ảnh*/
+.column3 .horizontal-scroll-container{
+    width: 100%;
+    max-width: 320px;
+    height: 50px;
+    overflow: hidden;/* [QUAN TRỌNG] Ẩn phần nội dung bị tràn ra ngoài */
+    margin-top: 10px;
+    background-image: url(https://i.pinimg.com/736x/93/40/a0/9340a0272bfa5967fac9ada03bfd7d5f.jpg);
+    background-repeat: repeat;
+    background-size: 100px 100px;
+    padding: 15px 10px 10px 10px;
+    position: relative;
+}
+
+.column3 .horizontal-scroll-container .scroll-content{
+    position: absolute;
+    top: 10px;
+    display: flex;
+    white-space: nowrap;
+    width: fit-content;
+    animation: marquee-scroll 5s linear infinite;
+}
+
+.column3 .horizontal-scroll-container .scroll-content:hover{
+    animation-play-state: paused;
+}
+
+.column3 .scroll-content img{
+    height: 50px;
+    width: 75px;
+    margin: 0 5px;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+@keyframes marquee-scroll {
+    from {
+        /* Bắt đầu ở vị trí 0 */
+        transform: translateX(0);
+    }
+    to {
+        /* [QUAN TRỌNG] Dịch chuyển sang trái bằng tổng chiều rộng của MỘT bộ hình ảnh */
+        /* Nếu bộ hình ảnh của bạn rộng 500px, hãy dịch 500px */
+        /* Chúng ta dùng 50% để dịch chuyển nửa nội dung (bộ 1) */
+        transform: translateX(-50%); 
+    }
+}
+
+/* Thu hẹp màn hình */
+/* Responsive: Khi màn hình nhỏ hơn 900px (hoặc tuỳ bạn chỉnh lại) */
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: 1fr; /* Dồn về 1 cột */
+  }
+
+  .column1 {
+    order: 1;
+  }
+  .column2 {
+    order: 2;
+  }
+  .column3 {
+    order: 3;
+  }
+  
+}
+/* --------------------[POST-LIST PAGE]----------------------- */
+
+/*FOOTER*/
+footer {
+    background-color: #3E2723;
+    color: #EEE8DF;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
