@@ -9,7 +9,7 @@ body{
 }
 
 /*HEADER*/
-header{
+.home-header{
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -18,7 +18,7 @@ header{
     max-width: 1200px;
     margin: 0 auto;
 }
-header #headerimg {
+.home-header #headerimg {
     width: 100%;
     height: 500px;
     display: block;
@@ -58,7 +58,7 @@ header #headerimg {
     text-decoration: underline;
 }
 
-header #home-title{
+.home-header #home-title{
     font-family: 'Goldman', Arial, Helvetica, sans-serif;
     position: absolute;
     bottom: 0px;
@@ -709,7 +709,107 @@ main{
   
 }
 /* --------------------[POST-LIST PAGE]----------------------- */
+#postlistpage-header {
+    font-size: 30px;
+    margin: 0 auto;
+    padding: 0;
+    background: #3E2723;
+    color: #EEE8DF;
+    width: 100%; 
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+}
 
+#postlistpage-header h1{
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    font-size: 50px;
+}
+
+#postlistpage-header #nav-bar{
+    display: flex;
+    align-items: center;
+    margin-right: 20px;
+}
+
+#nav-bar a{
+    text-decoration: none;
+    color: #EEE8DF;
+    font-family: 'Goldman', Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    margin: 0 7px;
+}
+
+
+.postlistpage-main {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    max-width: 100%;
+    margin: 10px auto;
+    gap: 20px;
+    align-items: start;
+}
+
+.column1-postlistpage{
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    background-image: url(img/blurstar.jpg.crdownload);
+    background-size: 200px auto;
+    background-repeat: repeat;
+    padding: 10px;
+    border-radius: 5px;
+    
+}
+
+.column1-postlistpage .post1{
+    position: relative;
+    width: 100%;
+    height: 140px;
+    background: #C4BCB0;
+    margin: 0 0 10px 0;
+    border-radius: 5px;
+    transform: scale(1);
+    transition: all 0.3s ease-in-out 0s;
+    box-shadow: 1px 1px 2px 1px #3E2723;
+}
+
+.column1-postlistpage img{
+    position: absolute;
+    width: 120px;
+    max-width: 100%;
+    height: 120px;
+    object-fit: cover;
+    left: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.column1-postlistpage .nd{
+    position: absolute;
+    left: 130px;
+}
+
+.column1-postlistpage a{
+    text-decoration: none;
+    color: #3E2723;
+    font-family: 'Handjet', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(196,188,176,2.0);
+    font-size: 25px;
+    transition: all 0.4s ease-in-out 0s;
+}
+
+.column1-postlistpage a:hover{
+    text-decoration: underline;
+}
+
+.column1-postlistpage .date{
+    font-family: sans-serif;
+    color: grey;
+    font-size: 12px;
+}
 /*FOOTER*/
 footer {
     background-color: #3E2723;
